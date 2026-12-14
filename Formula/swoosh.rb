@@ -35,8 +35,8 @@ class Swoosh < Formula
   on_macos do
     on_arm do
       # TODO: replace url/sha256 with the real aarch64 tarball from release.sh output.
-      url "https://github.com/bitsurgery/swoosh/releases/download/v0.2.46/swoosh-0.2.46-aarch64-apple-darwin.tar.gz"
-      sha256 "a2deb30324f5369d5ecbd4533c4efd210c046ffc0a68ae678cfc8b1d72293a20"
+      url "https://github.com/bitsurgery/swoosh/releases/download/v0.2.47/swoosh-0.2.47-aarch64-apple-darwin.tar.gz"
+      sha256 "4f1e7b3e21dd61d2a0d33e81449c605b0cc6e3d5fd5598781744be1083ad2bfc"
     end
 
     on_intel do
